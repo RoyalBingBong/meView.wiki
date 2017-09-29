@@ -1,4 +1,5 @@
 - [[Home]]
 - [[Manual]]
-- [[Manual]]
-- [[Manual]]
+- [[Custom-Themes]]
+- [[Developers]]
+- [[Credits]]
