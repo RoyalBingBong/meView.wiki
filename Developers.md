@@ -7,4 +7,12 @@ It will install the dev-dependencies and the app's dependencies (`app/node_modul
 4. Use `npm start` (or `npm run debug`) to run the meView (with Developer menu enabled)
 
 
+## Dev-Mode
+When running meView in development-mode (`ELECTRON_ENV=development`) or when enabling developer mode in the Settings, you will get access to the Developer menu, which in return allows you to:
+* Reload meView via Ctrl+R
+* Use the Chrome DevTools
+* Open UserData folder in a quick way
+
+
+## Style:
 Code is run through [Prettier](https://github.com/prettier/prettier) nad if necessary through `eslint --fix` (`arrow-parens` is a bit weird with Prettier in VS Code)
